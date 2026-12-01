@@ -9,10 +9,10 @@
 
 #### 🚀 Recent releases ...
 
-*   [liquibase-percona v5.0.4](https://github.com/liquibase/liquibase-percona/releases/tag/v5.0.4) - 2026-08-21
-*   [PMD For Eclipse 7.26.0.v20260629-1513-r](https://github.com/pmd/pmd-eclipse-plugin/releases/tag/7.26.0.v20260629-1513-r) - 2026-06-29
-*   [PMD 7.26.0 (29-June-2026)](https://github.com/pmd/pmd/releases/tag/pmd_releases/7.26.0) - 2026-06-29
-*   [EasyScreenCast v1.13.2](https://github.com/EasyScreenCast/EasyScreenCast/releases/tag/1.13.2) - 2026-06-03
+*   [liquibase-percona v5.0.4.1](https://github.com/liquibase/liquibase-percona/releases/tag/v5.0.4.1) - 2026-12-01
+*   [EasyScreenCast v1.14.0](https://github.com/EasyScreenCast/EasyScreenCast/releases/tag/1.14.0) - 2026-12-01
+*   [PMD For Eclipse 7.30.0.v20261127-0913-r](https://github.com/pmd/pmd-eclipse-plugin/releases/tag/7.30.0.v20261127-0913-r) - 2026-11-27
+*   [PMD 7.30.0 (27-November-2026)](https://github.com/pmd/pmd/releases/tag/pmd_releases/7.30.0) - 2026-11-27
 *   [vscode-apex-pmd 0.11.0 - 2026-05-15](https://github.com/ChuckJonas/vscode-apex-pmd/releases/tag/v0.11.0) - 2026-05-15
 *   [GitHub Action for PMD v2.0.0](https://github.com/pmd/pmd-github-action/releases/tag/v2.0.0) - 2024-03-17
 *   [chunk-php 1.0.0 (2020-06-06)](https://github.com/adangel/chunk-php/releases/tag/1.0.0) - 2020-06-06
